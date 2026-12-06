@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"ns.dam.videojuego","l":"Enemigo"},{"p":"ns.dam.videojuego","l":"Jugador"},{"p":"ns.dam.videojuego","l":"Personaje"},{"p":"ns.dam.videojuego","l":"Videojuego"}];updateSearchResults();
